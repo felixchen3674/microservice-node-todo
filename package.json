@@ -1,0 +1,12 @@
+{
+  "name": "microservice-node-todo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "install:all": "npm --prefix user-service install && npm --prefix todo-service install && npm --prefix category-service install && npm --prefix api-gateway install",
+    "build:all": "npm --prefix user-service run build && npm --prefix todo-service run build && npm --prefix category-service run build && npm --prefix api-gateway run build",
+    "docker:up": "docker-compose up --build -d",
+    "docker:down": "docker-compose down",
+    "docker:logs": "docker-compose logs -f"
+  }
+}
